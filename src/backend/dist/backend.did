@@ -1,0 +1,9 @@
+service : {
+  getGamesPlayed: () -> (nat) query;
+  getHighScores: () -> (vec record {
+                              text;
+                              nat;
+                            }) query;
+  incrementGamesPlayed: () -> (nat);
+  submitScore: (playerName: text, score: nat) -> ();
+}

@@ -1,0 +1,21 @@
+{
+  "overview": "A 3D space shooter game where you navigate a spaceship made of diamonds and shoot meteors of varying speeds. Features progressive scoring, mobile touch controls, and a welcome screen with game stats.",
+  "features": [
+    "3D spaceship made of cut diamonds with ion drive effect",
+    "Meteors of varying sizes, colors, and speeds with realistic explosions",
+    "Progressive scoring — faster and smaller meteors worth more points",
+    "Mobile-friendly with a dedicated FIRE button and touch controls",
+    "Welcome screen with Games Played counter and app version display",
+    "5-shot burst mechanic — retrigger required after each burst"
+  ],
+  "category": "games",
+  "tags": [
+    "game",
+    "3d",
+    "space",
+    "shooter",
+    "threejs",
+    "mobile-friendly"
+  ],
+  "last_updated": "2026-05-17T08:53:41.894Z"
+}
